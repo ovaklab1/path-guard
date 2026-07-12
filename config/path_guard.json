@@ -1,0 +1,5 @@
+{
+  "dedupe": true,
+  "warn_missing": true,
+  "max_report": 5
+}
